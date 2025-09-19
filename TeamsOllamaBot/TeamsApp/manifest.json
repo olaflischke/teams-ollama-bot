@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "1.0.0",
+  "id": "YOUR_BOT_APP_ID_HERE",
+  "packageName": "com.olaflischke.teams-ollama-bot",
+  "developer": {
+    "name": "Olaf Lischke",
+    "websiteUrl": "https://github.com/olaflischke",
+    "privacyUrl": "https://github.com/olaflischke/teams-ollama-bot/blob/main/PRIVACY.md",
+    "termsOfUseUrl": "https://github.com/olaflischke/teams-ollama-bot/blob/main/TERMS.md"
+  },
+  "icons": {
+    "color": "icon-color.png",
+    "outline": "icon-outline.png"
+  },
+  "name": {
+    "short": "Ollama Bot",
+    "full": "Ollama AI Assistant für Microsoft Teams"
+  },
+  "description": {
+    "short": "KI-Assistent mit lokaler Ollama-Integration",
+    "full": "Ein intelligenter Bot, der lokale Ollama LLM-Modelle nutzt, um Fragen zu beantworten und bei verschiedenen Aufgaben zu helfen."
+  },
+  "accentColor": "#FFFFFF",
+  "bots": [
+    {
+      "botId": "YOUR_BOT_APP_ID_HERE",
+      "scopes": [
+        "personal",
+        "team",
+        "groupchat"
+      ],
+      "commandLists": [
+        {
+          "scopes": [
+            "personal",
+            "team",
+            "groupchat"
+          ],
+          "commands": [
+            {
+              "title": "help",
+              "description": "Zeigt verfügbare Befehle"
+            },
+            {
+              "title": "models",
+              "description": "Listet verfügbare Ollama-Modelle"
+            },
+            {
+              "title": "clear",
+              "description": "Löscht den Gesprächskontext"
+            },
+            {
+              "title": "status",
+              "description": "Zeigt Ollama-Status"
+            }
+          ]
+        }
+      ],
+      "supportsFiles": false,
+      "isNotificationOnly": false
+    }
+  ],
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ],
+  "validDomains": [
+    "YOUR_DOMAIN_HERE"
+  ]
+}
